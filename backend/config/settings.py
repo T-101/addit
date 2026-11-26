@@ -61,7 +61,7 @@ INSTALLED_APPS = [
     'django_extensions',
     'rest_framework.authtoken',
     'rest_framework',
-    'django_simple_plausible',
+    'django_analytics_tags',
     # our apps
     'addit',
 ]
